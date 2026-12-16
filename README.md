@@ -1,6 +1,6 @@
 # Halflight
 
-A read-only photography exhibition with looping film strips, album previews, keyboard and touch navigation, and a particle globe transition. [Open the gallery](https://ezmata-101.github.io/clicks/).
+A read-only photography exhibition with looping film strips, album previews, keyboard and touch navigation, and a particle globe transition. [Open the gallery](https://mobaswir.live/clicks/).
 
 ## Run locally
 
