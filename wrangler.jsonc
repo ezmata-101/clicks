@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "halflight",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "images": { "binding": "IMAGES" },
+  // Change to your bucket name. Omit r2_buckets for a Drive-only site.
+  "r2_buckets": [{ "binding": "PHOTOS", "bucket_name": "halflight-photos" }]
+}

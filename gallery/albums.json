@@ -1,0 +1,82 @@
+{
+  "albums": [
+    {
+      "id": "water-and-sky",
+      "title": "Water & Sky",
+      "photos": [
+        {
+          "id": "07ef0435f0928ae809259701",
+          "alt": "Boats beneath the clouds"
+        },
+        {
+          "id": "9fad7ff221a24e5b57a48878",
+          "alt": "Rose light on the water"
+        },
+        {
+          "id": "8b0761a37f7a52df5fd93da6",
+          "alt": "Golden clouds above the river"
+        },
+        {
+          "id": "5f9942141a2526cf58849658",
+          "alt": "After sunset"
+        },
+        {
+          "id": "6d5cf1de1dffa5d8b5819c38",
+          "alt": "Twilight beneath the branches"
+        }
+      ]
+    },
+    {
+      "id": "at-dusk",
+      "title": "At Dusk",
+      "photos": [
+        {
+          "id": "1c8a8f390d6b72bc742b0289",
+          "alt": "Palms in the blue hour"
+        },
+        {
+          "id": "0d423077988bfa8c1a0ab88e",
+          "alt": "Street signs at sunset"
+        },
+        {
+          "id": "f18b0d206f5f45d33e703c76",
+          "alt": "Fireworks above the rooftops"
+        },
+        {
+          "id": "7d2a3364258e28d2fb94d82b",
+          "alt": "Last light across the fields"
+        },
+        {
+          "id": "01495ac8b93dcd5d37002d9e",
+          "alt": "Bare branches against the sky"
+        },
+        {
+          "id": "4fbdd917cbde295de4412220",
+          "alt": "A trail of light over rooftops"
+        }
+      ]
+    },
+    {
+      "id": "close-encounters",
+      "title": "Close Encounters",
+      "photos": [
+        {
+          "id": "774e1eab98fcf3f2b2b7e7d8",
+          "alt": "Red dragonfly"
+        },
+        {
+          "id": "f261d328d261db3a01a30533",
+          "alt": "Green eyes"
+        },
+        {
+          "id": "4bf2124b75168e3c45cf5a9f",
+          "alt": "Small bird on the window grille"
+        },
+        {
+          "id": "7d3d16f2aa4d719826e4d76d",
+          "alt": "Birds in a clearing"
+        }
+      ]
+    }
+  ]
+}
